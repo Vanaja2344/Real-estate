@@ -1,0 +1,1079 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-blue: #003d82;
+    --dark-blue: #002952;
+    --light-gray: #f5f5f5;
+    --medium-gray: #999;
+    --dark-gray: #333;
+    --white: #ffffff;
+    --green: #28a745;
+    --red: #dc3545;
+    --transition: all 0.3s ease;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    line-height: 1.6;
+    color: var(--dark-gray);
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Navigation */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+    padding: 1rem 0;
+    transition: var(--transition);
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--primary-blue);
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--dark-gray);
+    font-weight: 500;
+    font-size: 0.95rem;
+    transition: var(--transition);
+    position: relative;
+}
+
+.nav-links a.active {
+    color: var(--primary-blue);
+}
+
+.nav-links a.active::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: var(--primary-blue);
+}
+
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.menu-toggle span {
+    width: 25px;
+    height: 2px;
+    background: var(--dark-gray);
+    transition: var(--transition);
+}
+
+/* Hero Section */
+.hero {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.hero-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('https://cdn.gobankingrates.com/wp-content/uploads/2019/07/Beautiful-luxury-home-exterior-iStock-1054759884.jpg');
+    opacity: 0.6;
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    z-index: -2;
+}
+
+.hero-bg::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.3);
+    z-index: -1;
+}
+
+.search-card-overlay {
+    position: relative;
+    z-index: 10;
+    width: 100%;
+    max-width: 900px;
+    padding: 2rem;
+}
+
+.search-card {
+    background: rgba(51, 51, 51, 0.9);
+    padding: 3rem;
+    border-radius: 10px;
+    color: var(--white);
+}
+
+.search-card h2 {
+    font-size: 2rem;
+    font-weight: 600;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.search-form {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.input-wrapper,
+.select-wrapper {
+    flex: 1;
+    min-width: 200px;
+}
+
+.input-wrapper input,
+.select-wrapper select {
+    width: 100%;
+    padding: 1rem 1.5rem;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-family: inherit;
+}
+
+.search-btn {
+    padding: 1rem 2rem;
+    background: var(--green);
+    color: var(--white);
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: var(--transition);
+}
+
+.search-btn:hover {
+    background: #218838;
+}
+
+.license-text {
+    text-align: center;
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.7);
+    margin-top: 1rem;
+}
+
+.license-text a {
+    color: #4a9eff;
+    text-decoration: underline;
+}
+
+/* Features Section */
+.features-section {
+    padding: 5rem 0;
+    background: var(--light-gray);
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 3rem;
+}
+
+.feature-card {
+    background: var(--white);
+    padding: 2.5rem 2rem;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    transition: var(--transition);
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.feature-icon {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 1.5rem;
+    background: var(--primary-blue);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--white);
+}
+
+.feature-icon svg {
+    width: 40px;
+    height: 40px;
+}
+
+.feature-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: var(--dark-gray);
+}
+
+.feature-card p {
+    color: var(--medium-gray);
+    margin-bottom: 1.5rem;
+    line-height: 1.8;
+}
+
+.read-more {
+    color: var(--primary-blue);
+    text-decoration: none;
+    font-weight: 500;
+    transition: var(--transition);
+}
+
+.read-more:hover {
+    text-decoration: underline;
+}
+
+/* Section Header */
+.section-header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.section-label {
+    font-size: 0.9rem;
+    color: var(--medium-gray);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 0.5rem;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--dark-gray);
+}
+
+/* Neighborhoods Section */
+.neighborhoods-section {
+    padding: 5rem 0;
+}
+
+.neighborhoods-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: 350px 350px;
+    gap: 1.5rem;
+    padding: 0 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.neighborhood-card {
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.neighborhood-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+}
+
+/* New York - Top Left (spans 2 columns) */
+.neighborhood-card:first-child {
+    grid-column: 1/4;
+    grid-row: 1;
+}
+
+/* San Francisco - Top Right (spans 2 columns) */
+.neighborhood-card:nth-child(2) {
+    grid-column: 4 / 7;
+    grid-row: 1;
+}
+
+/* Brooklyn - Bottom Left (1 column) */
+.neighborhood-card:nth-child(3) {
+    grid-column: 1/3;
+    grid-row: 2;
+}
+
+/* Chicago - Bottom Middle, Tall (spans 2 columns, 2 rows) */
+.neighborhood-card:nth-child(4) {
+    grid-column: 3/5;
+    grid-row: 2;
+}
+
+/* Los Angeles - Bottom Right (spans 2 columns) */
+.neighborhood-card:nth-child(5) {
+    grid-column: 5/7;
+    grid-row: 2;
+}
+
+.neighborhood-img {
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    transition: transform 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94), filter 0.4s ease;
+}
+
+.neighborhood-card:hover .neighborhood-img {
+    transform: scale(1.15);
+    filter: brightness(1.1);
+}
+
+.neighborhood-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.5), transparent);
+    padding: 2rem;
+    color: var(--white);
+    transition: all 0.4s ease;
+    transform: translateY(0);
+}
+
+.neighborhood-card:hover .neighborhood-overlay {
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.95), rgba(0, 0, 0, 0.6), transparent);
+    padding-bottom: 2.5rem;
+}
+
+.neighborhood-overlay h3 {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+    transition: transform 0.4s ease, font-size 0.4s ease;
+    transform: translateY(0);
+}
+
+.neighborhood-card:hover .neighborhood-overlay h3 {
+    transform: translateY(-5px);
+    font-size: 1.6rem;
+}
+
+.neighborhood-overlay p {
+    font-size: 0.95rem;
+    opacity: 0.9;
+    transition: transform 0.4s ease 0.1s, opacity 0.4s ease;
+    transform: translateY(0);
+}
+
+.neighborhood-card:hover .neighborhood-overlay p {
+    transform: translateY(-3px);
+    opacity: 1;
+}
+
+.img-ny { background-image: url('https://media.musely.com/u/f0373c37-000a-4f16-9332-cdd75ba05a9f.jpg');} 
+.img-sf { background-image: url('https://assets.dmagstatic.com/wp-content/uploads/2022/06/5358-Montrose-Dr.jpg');}          
+.img-bk { background-image: url('https://thearchitecturedesigns.com/wp-content/uploads/2019/05/12-residential-house-design-1024x702.jpg');}         
+.img-ch { background-image: url('https://thumbor.forbes.com/thumbor/fit-in/x/https://www.forbes.com/home-improvement/wp-content/uploads/2022/08/kiawah_island-realtor.jpg');}
+.img-la { background-image: url('https://i.pinimg.com/originals/3c/a1/98/3ca1981e82e3b574510214fa6f378d59.jpg');}
+
+/* CTA Section */
+.cta-section {
+    position: relative;
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.cta-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('http://www.njlux.com/wp-content/gallery/ramsey/suburban-house.jpg');
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    z-index: -2;
+}
+
+.cta-bg::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: -1;
+}
+
+.cta-content {
+    position: relative;
+    z-index: 10;
+    text-align: center;
+    color: var(--white);
+    max-width: 800px;
+    padding: 2rem;
+}
+
+.cta-label {
+    font-size: 10rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 1rem;
+    opacity: 0.9;
+}
+
+.cta-content p {
+    font-size: 1rem;
+    margin-bottom: 2rem;
+    opacity: 0.9;
+    line-height: 1.8;
+}
+
+.cta-btn {
+    display: inline-block;
+    padding: 1rem 2.5rem;
+    background: blue;
+    color: var(--white);
+    text-decoration: none;
+    font-weight: 600;
+    transition: var(--transition);
+}
+
+.cta-btn:hover {
+    background: #0052a3;
+    transform: translateY(-2px);
+}
+
+/* Listings Section */
+.listings-section {
+    padding: 5rem 0;
+    background: var(--light-gray);
+}
+
+.listings-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 2rem;
+}
+
+.listing-card {
+    background: var(--white);
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    transition: var(--transition);
+}
+
+.listing-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.listing-img {
+    position: relative;
+    width: 100%;
+    height: 250px;
+    background-size: cover;
+    background-position: center;
+}
+
+.img-listing-1 { background-image: url('https://s.abcnews.com/images/Business/GTY_house_kab_140204_16x9_992.jpg'); }
+.img-listing-2 { background-image: url('https://thumbor.forbes.com/thumbor/fit-in/x/https://www.forbes.com/home-improvement/wp-content/uploads/2022/08/kiawah_island-realtor.jpg'); }
+.img-listing-3 { background-image: url('https://www.thehousedesigners.com/images/plans/URD/bulk/6583/the-destination-front-rendering.jpg'); }
+.img-listing-4 { background-image: url('https://activedesigns.in/Upload/servicegallery/3b0e904f4e1f8408e1f1e0f81209b5731.jpg'); }
+.img-listing-5 { background-image: url('https://devvlsnxxkrq9.cloudfront.net/prod/assets/Wimbledon-Park-London-7-bedrooms_2022-10-26-140321_ktvy.jpg'); }
+.img-listing-6 { background-image: url('https://www.hollywoodreporter.com/wp-content/uploads/2023/03/image_h_01-H-2023.jpg?w=1296&h=730&crop=1'); }
+
+.favorite-btn {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.9);
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    color: var(--primary-blue);
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.favorite-btn:hover {
+    background: var(--white);
+    transform: scale(1.1);
+}
+
+.listing-content {
+    padding: 1.5rem;
+}
+
+.badge {
+    display: inline-block;
+    padding: 0.3rem 1rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.badge.sale {
+    background: var(--green);
+    color: var(--white);
+}
+
+.badge.rent {
+    background: var(--red);
+    color: var(--white);
+}
+
+.listing-content h3 {
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+    color: var(--dark-gray);
+}
+
+.location {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--medium-gray);
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+}
+
+.location svg {
+    flex-shrink: 0;
+}
+
+.price {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--primary-blue);
+    margin-bottom: 1rem;
+}
+
+.price span {
+    font-size: 0.9rem;
+    font-weight: 400;
+    color: var(--medium-gray);
+}
+
+.listing-meta {
+    display: flex;
+    gap: 1.5rem;
+    list-style: none;
+    padding-top: 1rem;
+    border-top: 1px solid var(--light-gray);
+}
+
+.listing-meta li {
+    font-size: 0.9rem;
+    color: var(--dark-gray);
+}
+
+.listing-meta strong {
+    display: block;
+    color: var(--medium-gray);
+    font-weight: 500;
+    margin-bottom: 0.2rem;
+}
+
+/* Why Section */
+.why-section {
+    background-color: #04172b;
+    padding: 0;
+}
+
+.why-container {
+    height: 600px;
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+.why-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: stretch;
+}
+
+.why-content {
+    height: 600px;
+    padding: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.why-content .section-label {
+    color: #fff;
+    letter-spacing: 3px;
+    font-size: 13px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.why-content h2 {
+    font-size: 48px;
+    font-weight: 500;
+    color: white;
+    margin-bottom: 30px;
+}
+
+.why-content p {
+    color: #cbd5e1;
+    line-height: 1.8;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+
+.why-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 15px 40px;
+    background: #1e5fa3;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    width: fit-content;
+}
+.why-image {
+    height: 600px;
+    width: 100%;
+    background-image: url('https://www.picklee.com/wp-content/uploads/2018/03/therapeutic-benefits-of-having-a-family-pet-1024x682.jpeg');
+    background-size: cover;
+    background-position: center center;
+}
+
+
+/* Services Section */
+.services-section {
+    padding: 5rem 0;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.service-card {
+    background: var(--white);
+    padding: 2.5rem 2rem;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    transition: var(--transition);
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.service-icon {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 1.5rem;
+    border: 2px solid #e0e0e0;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--primary-blue);
+    background: var(--white);
+}
+
+.service-icon svg {
+    width: 35px;
+    height: 35px;
+}
+
+.service-card h3 {
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+    color: var(--dark-gray);
+}
+
+.service-card p {
+    color: var(--medium-gray);
+    line-height: 1.8;
+}
+
+/* Agents Section */
+.agents-section {
+    padding: 5rem 0;
+    background: var(--light-gray);
+}
+
+.agents-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.agent-card {
+    background: var(--white);
+    padding: 2rem;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    transition: var(--transition);
+}
+
+.agent-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.agent-avatar {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin: 0 auto 1.5rem;
+    background-size: cover;
+    background-position: center;
+    border: 5px solid var(--light-gray);
+}
+
+.agent-1 { background-image: url('https://tse1.mm.bing.net/th/id/OIP._pvkBphCAHWr20QtLq8SVAHaFj?pid=Api&P=0&h=180'); }
+.agent-2 { background-image: url('https://1.bp.blogspot.com/-Zox478yshPk/TyG_9ypJmSI/AAAAAAAALBw/zITxCU5_fFI/s1600/Liam-liam-court-6172494-343-266.jpg'); }
+.agent-3 { background-image: url('https://i.pinimg.com/originals/dd/4c/bb/dd4cbb7af5b14e2a4e3ddab930b12ada.jpg'); }
+.agent-4 { background-image: url('https://hookedoneverything.com/wp-content/uploads/2018/01/Hugh-Jackman-Sexy-Pictures.jpg'); }
+
+.agent-card h3 {
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+    color: var(--dark-gray);
+}
+
+.agent-card p {
+    color: var(--medium-gray);
+    margin-bottom: 1rem;
+}
+
+.view-details {
+    color: var(--primary-blue);
+    text-decoration: none;
+    font-weight: 500;
+    transition: var(--transition);
+}
+
+.view-details:hover {
+    text-decoration: underline;
+}
+
+/* Footer */
+.footer-section {
+    position: relative;
+    padding: 4rem 0 2rem;
+    color: var(--white);
+    overflow: hidden;
+}
+
+.footer-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+    background-size: cover;
+    background-position: center;
+    z-index: -2;
+}
+
+.footer-bg::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.8);
+    z-index: -1;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 3rem;
+    margin-bottom: 3rem;
+    position: relative;
+    z-index: 10;
+}
+
+.footer-col h3 {
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.footer-col p {
+    color: rgba(255, 255, 255, 0.8);
+    line-height: 1.8;
+    margin-bottom: 1rem;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col ul li {
+    margin-bottom: 0.8rem;
+}
+
+.footer-col ul li a {
+    color: rgba(255, 255, 255, 0.8);
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.footer-col ul li a:hover {
+    color: var(--white);
+    padding-left: 5px;
+}
+
+.footer-col ul li span {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.subscribe-form {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.subscribe-form input {
+    flex: 1;
+    padding: 0.8rem;
+    border: none;
+    border-radius: 5px;
+    font-family: inherit;
+}
+
+.subscribe-form button {
+    padding: 0.8rem 1.5rem;
+    background: #0066cc;
+    color: var(--white);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: var(--transition);
+}
+
+.subscribe-form button:hover {
+    background: #0052a3;
+}
+
+.social-links {
+    display: flex;
+    gap: 1rem;
+}
+
+.social-links a {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--white);
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.social-links a:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: translateY(-3px);
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 0.9rem;
+    position: relative;
+    z-index: 10;
+}
+
+
+
+/******************************
+ RESPONSIVE MEDIA QUERIES
+******************************/
+
+/* ====== Tablets (max-width: 1024px) ====== */
+@media (max-width: 1024px){
+
+    /* NEIGHBORHOODS – 2 cards per row */
+    .neighborhoods-grid {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: auto;
+    }
+
+    .neighborhood-card {
+        grid-column: span 1 !important;
+        grid-row: auto !important;
+        height: 250px;
+    }
+
+    /* WHY SECTION FIX */
+    .why-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .why-image {
+        height: 100%;
+        min-height: 500px;
+    }
+
+    /* SERVICES SECTION – prevent overlapping */
+    .services-section {
+        margin-top: 50px;
+        padding-top: 80px;
+    }
+}
+
+
+
+/* ====== Tablets & Mobiles (max-width: 768px) ====== */
+@media (max-width: 768px){
+
+    /* Navbar */
+    .menu-toggle { display: flex; }
+
+    .nav-links {
+        position: fixed;
+        top: 70px;
+        left: -100%;
+        width: 100%;
+        background: white;
+        flex-direction: column;
+        padding: 2rem;
+        box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        transition: 0.3s;
+    }
+
+    .nav-links.active { left: 0; }
+
+    /* NEIGHBORHOODS – 2 cards */
+    .neighborhoods-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .neighborhood-card {
+        height: 220px;
+    }
+
+    /* WHY SECTION – stack */
+    .why-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .why-image {
+        height: 350px;
+    }
+
+    /* SERVICES FIX */
+    .services-section {
+        margin-top: 0;
+        padding-top: 60px;
+    }
+}
+
+
+
+/* ====== Mobile Devices (max-width: 480px) ====== */
+@media (max-width: 480px){
+
+    /* Single column grids */
+    .features-grid,
+    .listings-grid,
+    .services-grid,
+    .agents-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* NEIGHBORHOODS – 1 card per row */
+    .neighborhoods-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .neighborhood-card {
+        height: 240px;
+    }
+
+    /* WHY SECTION */
+    .why-content {
+        padding: 40px 25px;
+    }
+
+    .why-image {
+        height: 250px;
+    }
+
+    /* SERVICES FIX */
+    .services-section {
+        margin-top: 0;
+        padding-top: 50px;
+    }
+
+    /* Section titles */
+    .section-title {
+        font-size: 1.8rem;
+    }
+}

@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alto Estates</title>
+    <link rel="icon" href="https://static.vecteezy.com/system/resources/previews/010/151/486/non_2x/home-icon-real-estate-sign-design-free-png.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Hero Section with Navigation -->
+    <header class="hero" id="home">
+        <nav class="navbar">
+            <div class="container">
+                <div class="brand">Alto Estates</div>
+                <button class="menu-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-links">
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#properties">Properties</a></li>
+                    <li><a href="#agents">Agents</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+        
+        <!-- Hero Background Image -->
+        <div class="hero-bg"></div>
+        
+        <!-- Search Card Overlay -->
+        <div class="search-card-overlay">
+            <div class="search-card">
+                <h2>Search your next dream home here</h2>
+                <form class="search-form">
+                    <div class="input-wrapper">
+                        <input type="text" placeholder="Enter address, ZIP code, Neighbo" required>
+                    </div>
+                    <div class="select-wrapper">
+                        <select>
+                            <option>For Rent</option>
+                            <option>For Sale</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="search-btn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <path d="m21 21-4.35-4.35"></path>
+                        </svg>
+                        Start Search
+                    </button>
+                </form>
+            </div>
+        </div>
+    </header>
+
+    <!-- Features Section -->
+    <section class="features-section" id="features">
+        <div class="container">
+            <div class="features-grid">
+                <article class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"></path>
+                        </svg>
+                    </div>
+                    <h3>Award Winning Broker</h3>
+                    <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.</p>
+                    <a href="#" class="read-more">Find out more</a>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                            <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                        </svg>
+                    </div>
+                    <h3>New Houses</h3>
+                    <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.</p>
+                    <a href="#" class="read-more">Find out more</a>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="12" y1="1" x2="12" y2="23"></line>
+                            <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                        </svg>
+                    </div>
+                    <h3>Affordable Houses</h3>
+                    <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.</p>
+                    <a href="#" class="read-more">Find out more</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Neighborhoods Section -->
+    <section class="neighborhoods-section" id="properties">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-label">Explore</p>
+                <h2 class="section-title">Explore Our Neighborhoods</h2>
+            </div>
+        </div>
+        <div class="neighborhoods-grid">
+            <div class="neighborhood-card">
+                <div class="neighborhood-img img-ny"></div>
+                <div class="neighborhood-overlay">
+                    <h3>New York</h3>
+                    <p>430 Properties</p>
+                </div>
+            </div>
+            <div class="neighborhood-card">
+                <div class="neighborhood-img img-sf"></div>
+                <div class="neighborhood-overlay">
+                    <h3>San Francisco</h3>
+                    <p>294 Properties</p>
+                </div>
+            </div>
+            <div class="neighborhood-card">
+                <div class="neighborhood-img img-bk"></div>
+                <div class="neighborhood-overlay">
+                    <h3>Brooklyn</h3>
+                    <p>300 Properties</p>
+                </div>
+            </div>
+            <div class="neighborhood-card tall">
+                <div class="neighborhood-img img-ch"></div>
+                <div class="neighborhood-overlay">
+                    <h3>Chicago</h3>
+                    <p>268 Properties</p>
+                </div>
+            </div>
+            <div class="neighborhood-card">
+                <div class="neighborhood-img img-la"></div>
+                <div class="neighborhood-overlay">
+                    <h3>Los Angeles</h3>
+                    <p>342 Properties</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section" id="about">
+        <div class="cta-bg"></div>
+        <div class="cta-content">
+            <p class="cta-label">Best Home & Properties</p>
+            <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.</p>
+            <a href="#" class="cta-btn">Find out more</a>
+        </div>
+    </section>
+
+    <!-- Featured Listings Section -->
+    <section class="listings-section" id="listings">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-label">Featured</p>
+                <h2 class="section-title">Featured Listing</h2>
+            </div>
+            <div class="listings-grid">
+                <article class="listing-card">
+                    <div class="listing-img img-listing-1">
+                        <button class="favorite-btn" aria-label="Add to favorites">♡</button>
+                    </div>
+                    <div class="listing-content">
+                        <span class="badge sale">For Sale</span>
+                        <h3>3 Bed Room Property for Sale</h3>
+                        <p class="location">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                            360 W Wellington Chicago, IL 60657
+                        </p>
+                        <div class="price">$1,121,000 <span>/ month</span></div>
+                        <ul class="listing-meta">
+                            <li><strong>Area</strong> 2400 m2</li>
+                            <li><strong>Beds</strong> 3</li>
+                            <li><strong>Baths</strong> 2</li>
+                            <li><strong>Garages</strong> 1</li>
+                        </ul>
+                    </div>
+                </article>
+                <article class="listing-card">
+                    <div class="listing-img img-listing-2">
+                        <button class="favorite-btn" aria-label="Add to favorites">♡</button>
+                    </div>
+                    <div class="listing-content">
+                        <span class="badge sale">For Sale</span>
+                        <h3>3 Bed Room Property for Sale</h3>
+                        <p class="location">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                            360 W Wellington Chicago, IL 60657
+                        </p>
+                        <div class="price">$250,000 <span>/ month</span></div>
+                        <ul class="listing-meta">
+                            <li><strong>Area</strong> 2400 m2</li>
+                            <li><strong>Beds</strong> 3</li>
+                            <li><strong>Baths</strong> 2</li>
+                            <li><strong>Garages</strong> 1</li>
+                        </ul>
+                    </div>
+                </article>
+                <article class="listing-card">
+                    <div class="listing-img img-listing-3">
+                        <button class="favorite-btn" aria-label="Add to favorites">♡</button>
+                    </div>
+                    <div class="listing-content">
+                        <span class="badge rent">For Rent</span>
+                        <h3>3 Bed Room Property for Sale</h3>
+                        <p class="location">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                            360 W Wellington Chicago, IL 60657
+                        </p>
+                        <div class="price">$60,000 <span>/ month</span></div>
+                        <ul class="listing-meta">
+                            <li><strong>Area</strong> 2400 m2</li>
+                            <li><strong>Beds</strong> 3</li>
+                            <li><strong>Baths</strong> 2</li>
+                            <li><strong>Garages</strong> 1</li>
+                        </ul>
+                    </div>
+                </article>
+                <article class="listing-card">
+                    <div class="listing-img img-listing-4">
+                        <button class="favorite-btn" aria-label="Add to favorites">♡</button>
+                    </div>
+                    <div class="listing-content">
+                        <span class="badge sale">For Sale</span>
+                        <h3>3 Bed Room Property for Sale</h3>
+                        <p class="location">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                            360 W Wellington Chicago, IL 60657
+                        </p>
+                        <div class="price">$125,000 <span>/ month</span></div>
+                        <ul class="listing-meta">
+                            <li><strong>Area</strong> 2400 m2</li>
+                            <li><strong>Beds</strong> 3</li>
+                            <li><strong>Baths</strong> 2</li>
+                            <li><strong>Garages</strong> 1</li>
+                        </ul>
+                    </div>
+                </article>
+                <article class="listing-card">
+                    <div class="listing-img img-listing-5">
+                        <button class="favorite-btn" aria-label="Add to favorites">♡</button>
+                    </div>
+                    <div class="listing-content">
+                        <span class="badge rent">For Rent</span>
+                        <h3>3 Bed Room Property for Sale</h3>
+                        <p class="location">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                            360 W Wellington Chicago, IL 60657
+                        </p>
+                        <div class="price">$211,000 <span>/ month</span></div>
+                        <ul class="listing-meta">
+                            <li><strong>Area</strong> 2400 m2</li>
+                            <li><strong>Beds</strong> 3</li>
+                            <li><strong>Baths</strong> 2</li>
+                            <li><strong>Garages</strong> 1</li>
+                        </ul>
+                    </div>
+                </article>
+                <article class="listing-card">
+                    <div class="listing-img img-listing-6">
+                        <button class="favorite-btn" aria-label="Add to favorites">♡</button>
+                    </div>
+                    <div class="listing-content">
+                        <span class="badge sale">For Sale</span>
+                        <h3>3 Bed Room Property for Sale</h3>
+                        <p class="location">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                            360 W Wellington Chicago, IL 60657
+                        </p>
+                        <div class="price">$130,000 <span>/ month</span></div>
+                        <ul class="listing-meta">
+                            <li><strong>Area</strong> 2400 m2</li>
+                            <li><strong>Beds</strong> 3</li>
+                            <li><strong>Baths</strong> 2</li>
+                            <li><strong>Garages</strong> 1</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+<!-- Why Choose Us Section -->
+    <section class="why-section" id="contact">
+        <div class="why-container">
+            <div class="why-grid">
+                <div class="why-content">
+                    <p class="section-label">Why Choose Us</p>
+                    <h2>You will love our services</h2>
+                    <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. Separated they live in Bookmarksgrove right at the coast of the Semantics, a large language ocean.</p>
+                    <p>A small river named Duden flows by their place and supplies it with the necessary regelialia. It is a paradisematic country, in which roasted parts of sentences fly into your mouth.</p>
+                    <a href="#" class="why-btn">Find out more</a>
+                </div>
+                <div class="why-image"></div>
+            </div>
+        </div>
+    </section>
+
+  
+    <!-- Services Section -->
+    <section class="services-section" id="services">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-label">Services</p>
+                <h2 class="section-title">Our Services</h2>
+            </div>
+            <div class="services-grid">
+                <article class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="8" y1="6" x2="21" y2="6"></line>
+                            <line x1="8" y1="12" x2="21" y2="12"></line>
+                            <line x1="8" y1="18" x2="21" y2="18"></line>
+                            <line x1="3" y1="6" x2="3.01" y2="6"></line>
+                            <line x1="3" y1="12" x2="3.01" y2="12"></line>
+                            <line x1="3" y1="18" x2="3.01" y2="18"></line>
+                        </svg>
+                    </div>
+                    <h3>Property Listing</h3>
+                    <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.</p>
+                </article>
+                <article class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+                        </svg>
+                    </div>
+                    <h3>Property Management</h3>
+                    <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.</p>
+                </article>
+                <article class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="12" y1="2" x2="12" y2="22"></line>
+                            <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                        </svg>
+                    </div>
+                    <h3>Renting Properties</h3>
+                    <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.</p>
+                </article>
+                <article class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                            <line x1="12" y1="2" x2="12" y2="22"></line>
+                            <line x1="2" y1="12" x2="22" y2="12"></line>
+                        </svg>
+                    </div>
+                    <h3>Selling Properties</h3>
+                    <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.</p>
+                </article>
+                <article class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                            <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                        </svg>
+                    </div>
+                    <h3>Book a Property</h3>
+                    <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.</p>
+                </article>
+                <article class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <path d="m21 21-4.35-4.35"></path>
+                        </svg>
+                    </div>
+                    <h3>Search Property</h3>
+                    <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Agents Section -->
+    <section class="agents-section" id="agents">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-label">Our People</p>
+                <h2 class="section-title">Our Agents</h2>
+            </div>
+            <div class="agents-grid">
+                <article class="agent-card">
+                    <div class="agent-avatar agent-1"></div>
+                    <h3>Jeremy Slater</h3>
+                    <p>Real Estate Broker</p>
+                    <a href="#" class="view-details">View Details</a>
+                </article>
+                <article class="agent-card">
+                    <div class="agent-avatar agent-2"></div>
+                    <h3>James Butterly</h3>
+                    <p>Buying Agent</p>
+                    <a href="#" class="view-details">View Details</a>
+                </article>
+                <article class="agent-card">
+                    <div class="agent-avatar agent-3"></div>
+                    <h3>James Smith</h3>
+                    <p>Real Estate Broker</p>
+                    <a href="#" class="view-details">View Details</a>
+                </article>
+                <article class="agent-card">
+                    <div class="agent-avatar agent-4"></div>
+                    <h3>Chris White</h3>
+                    <p>Selling Agent</p>
+                    <a href="#" class="view-details">View Details</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    
+    <!-- Footer -->
+    <footer class="footer-section">
+        <div class="footer-bg"></div>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>ABOUT Alto Estates.</h3>
+                    <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.</p>
+                    <a href="#" class="read-more">Read more…</a>
+                </div>
+                <div class="footer-col">
+                    <h3>QUICK LINKS</h3>
+                    <ul>
+                        <li><a href="#properties">Property Listing</a></li>
+                        <li><a href="#listings">Rent Properties</a></li>
+                        <li><a href="#services">Sell Properties</a></li>
+                        <li><a href="#agents">Agents</a></li>
+                        <li><a href="#services">Testimonial</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>POPULAR CITIES</h3>
+                    <ul>
+                        <li>New York <span>(320 properties)</span></li>
+                        <li>San Francisco <span>(294 properties)</span></li>
+                        <li>Brooklyn <span>(300 properties)</span></li>
+                        <li>Chicago <span>(268 properties)</span></li>
+                        <li>Los Angeles <span>(342 properties)</span></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>SUBSCRIBE</h3>
+                    <p>Far far away behind the word mountains far from.</p>
+                    <form class="subscribe-form">
+                        <input type="email" placeholder="Enter your email" required>
+                        <button type="submit">Send</button>
+                    </form>
+                    <div class="social-links">
+                        <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 Designed by Thentu Vanaja. All Copy Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
